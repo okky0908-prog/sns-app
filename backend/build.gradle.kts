@@ -5,9 +5,9 @@
 buildscript {
     dependencies {
         constraints {
-            classpath("tools.jackson.core:jackson-core:3.2.4")
-            classpath("tools.jackson.core:jackson-databind:3.2.4")
-            classpath("org.apache.commons:commons-lang3:3.21.0")
+            classpath("tools.jackson.core:jackson-core:3.3.0")
+            classpath("tools.jackson.core:jackson-databind:3.3.0")
+            classpath("org.apache.commons:commons-lang3:3.22.0")
         }
     }
 }
@@ -15,9 +15,9 @@ buildscript {
 plugins {
     java
     jacoco
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("com.diffplug.spotless") version "8.11.0"
+    id("com.diffplug.spotless") version "8.12.0"
 }
 
 group = "com.okimoto.sns"
@@ -36,8 +36,8 @@ repositories {
 
 val mybatisVersion = "4.1.0"
 val jjwtVersion = "0.13.0"
-val awsSdkVersion = "2.57.8"
-val springdocVersion = "3.2.0"
+val awsSdkVersion = "2.59.11"
+val springdocVersion = "3.2.1"
 val therapiVersion = "0.16.0"
 
 // Spring Boot 4.1.1 が使う版には脆弱性があるため、直った版を個別に指定する（Dependabot alerts。Issue #63・#70）。
